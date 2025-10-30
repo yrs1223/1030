@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P5.js 動態測驗系統</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    
+    <script src="sketch.js"></script>
+    
+    <style>
+        body {
+            /* 讓畫布居中，並避免滾動條 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+            overflow: hidden; /* 隱藏滾動條 */
+        }
+        
+        /* 設置 p5.js 創建的按鈕 (p5.Element) 樣式 */
+        button {
+            /* 讓自定義游標生效 */
+            cursor: none !important; 
+            
+            /* 設置按鈕的基礎樣式 */
+            border: 2px solid #009688;
+            background-color: #E0F2F1;
+            padding: 10px 20px;
+            font-size: 18px;
+            border-radius: 8px;
+            /* 設置過渡動畫，讓懸停/點擊效果更平滑 */
+            transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        button:disabled {
+            opacity: 0.8;
+            cursor: not-allowed !important;
+            transform: scale(1) !important;
+            box-shadow: none !important;
+        }
+        
+        /* 設置問題標題的樣式 */
+        h3 {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            color: #E0F2F1; /* 配合深色背景 */
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+            /* 確保文字不會超出寬度 */
+            word-wrap: break-word; 
+        }
+    </style>
+</head>
+<body>
+    </body>
+</html>

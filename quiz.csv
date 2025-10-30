@@ -1,0 +1,7 @@
+question,optionA,optionB,optionC,correctAnswer
+p5.js 是基於哪種語言的函式庫？,Python,JavaScript,Java,2
+HTML 中的 `<body>` 標籤主要用於？,設定網頁樣式,定義網頁結構,包含所有可見內容,3
+CSV 中的 'C' 代表什麼？,Code,Comma,Color,2
+若答對率達到 80% 以上，系統將產生什麼動畫？,鼓勵動畫,稱讚動畫,再接再厲動畫,2
+在 p5.js 中，用於從 CSV 載入資料的函式是？,loadData,loadText,loadTable,3
+一個完整的 p5.js 專案通常包含哪三個檔案？,HTML/CSS/JS,index/sketch/data,main/style/script,2
